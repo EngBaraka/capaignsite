@@ -1,0 +1,378 @@
+:root {
+  --navy-blue: #0b3d91;
+  --yellow: #f5c400;
+  --light-bg: #f5f7fa;
+  --text-dark: #333;
+  --red: #ff0000;
+  --gold: #D4AF37;
+  --mku-blue: #1E3A8A;
+  --mku-orange: #FF6F3C;
+  --card: #ffffff;
+}
+ html {scroll-behavior:smooth;}
+
+ section,
+header[id] {
+  scroll-margin-top: 130px; /* height of banner + navbar */
+}
+
+/* RESET */
+* {margin:0; padding:0; box-sizing:border-box; font-family:Arial, Helvetica, sans-serif;}
+body {background: var(--light-bg); color: var(--text-dark); line-height:1.6;}
+
+/* TOP BANNER */
+.top-banner {display:flex; align-items:center; justify-content:space-between; flex-wrap: nowrap; padding:10px 16px; background:var(--navy-blue); border-bottom:3px solid #ddd; position:sticky; top:0; z-index:1000; border-radius: 20px;}
+.logo {height:60px;}
+.banner-title {text-align:center; font-size:25px; font-weight:700; color:white; line-height:1.3;}
+.banner-title span {font-size:25px; font-weight:600;}
+
+@media (max-width: 600px) {
+
+  .logo {
+    height: 42px;
+    min-width: 42px;
+  }
+
+  .banner-title {
+    font-size: 14px;
+    text-align: center;
+    margin: 0 10px;
+    white-space: normal;
+  }
+
+  .banner-title span {
+    font-size: 12px;
+  }
+}
+
+
+/* HERO */
+.hero {
+  position: relative;
+  min-height: 100vh;                 /* FULL screen */
+  color: white;
+  text-align: center;
+  padding: 80px 20px;
+  background-image: url("images/group2.jpg");
+  background-size: cover;            /* Key for mobile */
+  background-position: center top;   /* Better for portraits */
+  background-repeat: no-repeat;
+  border-radius: 20px;               /* Fixed syntax */
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+/* Overlay */
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 20, 60, 0.75);
+}
+
+/* Ensure content above overlay */
+.hero > * {
+  position: relative;
+  z-index: 1;
+}
+
+/* Text */
+.hero h1 {
+  font-size: 2.6rem;
+}
+
+.hero p {
+  margin-top: 8px;
+  font-size: 1.15rem;
+}
+
+/* Slogan */
+.slogan {
+  margin-top: 15px;
+  color: var(--gold);
+  font-style: oblique;
+  font-size: 1.9rem;
+}
+
+/* Main logo */
+.hero-image {
+  display: block;
+  margin: 18px auto 0;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--yellow);
+}
+
+/* Small logo */
+.small-hero-image {
+  display: block;
+  margin: 10px auto 0;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--yellow);
+}
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .slogan {
+    font-size: 1.6rem;
+  }
+
+  .hero-image {
+    width: 160px;
+    height: 160px;
+  }
+}
+/* NAVIGATION */
+/* ===== NAVBAR ===== */
+.navbar {
+  position: sticky;
+  top: 70px; /* sits below top banner */
+  z-index: 999;
+  background: rgba(11, 61, 145, 0.95);
+  backdrop-filter: blur(6px);
+}
+
+.nav-container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 12px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-brand {
+  font-weight: 800;
+  font-size: 1.3rem;
+  color: var(--yellow);
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: 600;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--yellow);
+}
+
+.nav-cta {
+  background: var(--yellow);
+  color: var(--navy-blue) !important;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+/* Hamburger */
+.nav-toggle {
+  display: none;
+  font-size: 1.8rem;
+  color: white;
+  cursor: pointer;
+}
+
+/* MOBILE NAV */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: rgba(11, 61, 145, 0.98);
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    padding: 20px 0;
+    display: none;
+  }
+
+  .nav-links.show {
+    display: flex;
+  }
+}
+
+/* SECTIONS */
+section {max-width:1000px; margin:auto; padding:50px 20px;}
+section h2 {text-align:center; color: var(--navy-blue); margin-bottom:25px; font-size:1.8rem;}
+.about p, .why-vote p {text-align:center; max-width:800px; margin:auto;}
+
+/* VALUES */
+.values-grid {display:grid; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); gap:15px; text-align:center; font-weight:bold;}
+.values-grid div {background:white; padding:20px; border-radius:10px; border-left:5px solid var(--red);}
+
+/* MANIFESTO */
+.agenda-list {list-style:none; max-width:700px; margin:auto;}
+.agenda-list li {background:white; margin-bottom:12px; padding:15px; border-radius:8px; border-left:5px solid var(--red); cursor:pointer;}
+.agenda-list li:hover {background:#eef3fb;}
+.manifesto-detail {display:none; margin-top:8px; font-weight:normal; color:var(--text-dark);}
+
+/* ===== COALITION ASPIRANTS GRID (PREMIUM) ===== */
+/* ===== ASPIRANTS GRID FIX ===== */
+
+.aspirants-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 32px;
+  margin-top: 40px;
+  padding: 0 10px;
+}
+
+/* Card */
+.asp-card {
+  background: var(--card);
+  border-radius: 20px;
+  padding: 20px 18px 26px;
+  text-align: center;
+  position: relative;
+  box-shadow: 0 12px 28px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.asp-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* Position badge (FIXED visibility) */
+.asp-pos {
+  position: absolute;
+  top: 14px;
+  left: 20%;
+  right: 20%;
+  transform: translateX(-50%);
+  background: var(--mku-blue);
+  color: white;
+  padding: 9px 18px;
+  border-radius: 10px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+  z-index: 2;
+}
+
+/* Image FIX (balanced height) */
+.asp-photo {
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  border-radius: 14px;
+  margin-top: 36px;
+  background: #f1f3f6;
+  padding: 10px;
+}
+
+/* Name spacing FIX */
+.asp-name {
+  margin-top: 14px;
+  margin-bottom: 12px;
+  font-weight: 800;
+  font-size: 1.05rem;
+  color: var(--mku-blue);
+  line-height: 1.3;
+}
+
+/* Button FIX */
+.asp-btn {
+  display: inline-block;
+  padding: 10px 24px;
+  border-radius: 25px;
+  background: var(--mku-orange);
+  color: white;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.asp-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.22);
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .asp-photo {
+    height: 170px;
+  }
+}
+
+/* COUNTDOWN */
+.countdown {text-align:center; padding:40px 20px;}
+.countdown h2 {color: var(--navy-blue);}
+.countdown-timers {display:flex; justify-content:center; gap:40px; flex-wrap:wrap;}
+.countdown-timers div {background:white; padding:20px 30px; border-radius:10px; border-left:5px solid var(--red); font-weight:bold; font-size:1.2rem;}
+
+/* CONTACT */
+.whatsapp-float {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 55px;
+  height: 55px;
+  background-color: #25d366;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  z-index: 1000;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.whatsapp-float img {
+  width: 30px;
+  height: 30px;
+}
+
+.whatsapp-float:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.4);
+}
+@media (max-width: 600px) {
+  .whatsapp-float {
+    width: 50px;
+    height: 50px;
+    bottom: 15px;
+    right: 15px;
+  }
+
+  .whatsapp-float img {
+    width: 26px;
+    height: 26px;
+  }
+}
+
+/* FOOTER */
+footer {background: var(--navy-blue); color:white; text-align:center; padding:18px 10px; font-size:0.9rem;}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  .hero h1 {font-size:1.9rem;}
+  section {padding:35px 15px;}
+  .slide img {height:250px;}
+  .prev, .next {font-size:18px; padding:8px;}
+  .values-grid {grid-template-columns:1fr;}
+  .countdown-timers {flex-direction:column; gap:20px;}
+}

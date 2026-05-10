@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MKU Campaign Alliance</title>
+  <link rel="stylesheet" href="admin.css">
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <img id="allianceLogo" src="" alt="Alliance Logo">
+    <h1>MKU Campaign Alliance</h1>
+    <nav>
+      <a href="#aspirants">Aspirants</a>
+      <a href="#delegates">Delegates</a>
+      <a href="#voting">Voting</a>
+      <a id="adminLink" href="#">Admin Login</a>
+    </nav>
+  </header>
+
+  <!-- Landing Page -->
+  <section id="landing" class="hero" data-aos="fade-up">
+    <h2>Building a Better Tomorrow Together</h2>
+    <p>Welcome to the official coalition site of MKU student leaders united for positive change.</p>
+    <div class="buttons">
+      <button id="manifestoBtn">Read Our Manifesto</button>
+      <button id="meetAspirantsBtn">Meet Our Aspirants</button>
+    </div>
+  </section>
+
+  <!-- Manifesto Section -->
+  <section id="manifestoSection" class="hidden" data-aos="fade-up">
+    <h2>Our Manifesto</h2>
+    <div id="manifestoContent">No manifesto uploaded yet.</div>
+  </section>
+
+  <!-- Aspirants Section -->
+  <section id="aspirants" data-aos="fade-up">
+    <h2>Meet Our Aspirants</h2>
+    <div id="aspirantList" class="grid"></div>
+  </section>
+
+  <!-- Delegates Section -->
+  <section id="delegates" data-aos="fade-up">
+    <h2>Our Delegates</h2>
+
+    <div class="school">
+      <h3>School of Business</h3>
+      <div id="businessDelegates" class="delegate-grid"></div>
+    </div>
+
+    <div class="school">
+      <h3>School of Social Sciences</h3>
+      <div id="socialDelegates" class="delegate-grid"></div>
+    </div>
+
+    <div class="school">
+      <h3>School of Computing & Informatics</h3>
+      <div id="computingDelegates" class="delegate-grid"></div>
+    </div>
+
+    <div class="school">
+      <h3>School of Finance & Accounting</h3>
+      <div id="financeDelegates" class="delegate-grid"></div>
+    </div>
+  </section>
+
+  <!-- Voting Section -->
+  <section id="voting" data-aos="fade-up">
+    <h2>Voting Process Updates</h2>
+    <div id="votingPosts">No updates yet.</div>
+  </section>
+
+  <!-- Admin Section -->
+  <section id="adminSection" class="hidden" data-aos="fade-up">
+    <h2>Admin Control Panel</h2>
+
+    <div class="admin-controls">
+      <button onclick="addAspirant()">Add Aspirant</button>
+      <button onclick="addDelegate()">Add Delegate</button>
+      <button onclick="uploadManifesto()">Upload Manifesto</button>
+      <button onclick="postVotingUpdate()">Post Voting Update</button>
+      <button onclick="changeLogo()">Change Logo</button>
+    </div>
+    <div id="adminData"></div>
+  </section>
+
+  <footer>
+    <p>Developed by <strong>Baraka Elishama</strong> | Email: <a href="mailto:itsbarakake@gmail.com">itsbarakake@gmail.com</a></p>
+    <p>&copy; <span id="year"></span> Bug Busters | Email: <a href="mailto:bugbusters254@gmail.com">bugbusters254@gmail.com</a></p>
+  </footer>
+
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
+
+

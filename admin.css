@@ -1,0 +1,125 @@
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  background: #f4f7fb;
+  color: #222;
+}
+
+header {
+  background: linear-gradient(90deg, #0033a0, #ff8c00);
+  color: white;
+  padding: 1em 2em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header h1 {
+  margin: 0;
+}
+
+header img {
+  width: 60px;
+  height: 60px;
+  border-radius: 10px;
+  background: #fff;
+  object-fit: cover;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: opacity 0.3s;
+}
+
+nav a:hover {
+  opacity: 0.8;
+}
+
+.hero {
+  text-align: center;
+  padding: 4em 1em;
+  background: #fff;
+}
+
+.buttons button {
+  background: #0033a0;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.buttons button:hover {
+  background: #ff8c00;
+}
+
+section {
+  padding: 2em;
+}
+
+h2 {
+  color: #0033a0;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.aspirant {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1em;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.aspirant img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+.delegate-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.delegate {
+  background: #fff;
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  overflow: hidden;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.delegate img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.delegate-info {
+  text-align: center;
+  margin-top: 10px;
+}
+
+footer {
+  background: #0033a0;
+  color: #fff;
+  text-align: center;
+  padding: 1em 0;
+}
